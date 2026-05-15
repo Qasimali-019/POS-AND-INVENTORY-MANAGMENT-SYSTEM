@@ -140,10 +140,6 @@ The application will be available at `http://localhost:8080`.
 ---
 
 ## Screenshots
-
-## Screenshots
-
-## Screenshots
 <img src="images/admin (dashboard).jpg" width="100%">
 <img src="images/admin reports.jpg" width="100%">
 <img src="images/inventory(detail).jpg" width="100%">
